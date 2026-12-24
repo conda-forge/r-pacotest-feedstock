@@ -3,7 +3,7 @@
 
 package:
   name: r-pacotest
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dd8a1bed19d8c1c439390bb27cade784acaf975f0ab6ed4e28af24a1c286b830
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
